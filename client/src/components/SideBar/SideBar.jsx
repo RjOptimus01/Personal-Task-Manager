@@ -1,4 +1,4 @@
-import "./Sidebar.css";
+import "./SideBar.css";
 import { FaInbox, FaPlus, FaSearch, FaCheckCircle } from "react-icons/fa";
 import { MdOutlinePendingActions } from "react-icons/md";
 
