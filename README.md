@@ -4,8 +4,8 @@ I chose Exercise 1, the Personal Task Manager. The app is a simple full-stack ta
 
 ## Live Demo Links
 
-- Frontend: Add your deployed frontend link here
-- Backend: Add your deployed backend link here
+- Frontend: https://personal-task-manager-qhkmlf4nt-rishabh-jain-dev.vercel.app/
+- Backend: https://personal-task-manager-u4f5.onrender.com
 
 ## Tech Stack
 
