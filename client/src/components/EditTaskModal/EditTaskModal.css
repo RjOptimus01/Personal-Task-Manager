@@ -1,0 +1,132 @@
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(23, 37, 42, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    z-index: 1000;
+}
+
+.modal {
+    width: min(626px, 100%);
+    background: var(--white);
+    border-radius: 10px;
+    padding: 36px 38px;
+    box-shadow: 0 16px 36px rgba(23, 37, 42, 0.18);
+}
+
+.modal h2 {
+    margin-bottom: 28px;
+    color: var(--ink);
+    font-size: 1.8rem;
+    line-height: 1.1;
+}
+
+.modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.modal label {
+    color: var(--ink);
+    font-size: 1.12rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 4px;
+}
+
+.modal input,
+.modal textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid rgba(23, 37, 42, 0.2);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--ink);
+    font-size: 1rem;
+    font-weight: 700;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.modal input {
+    min-height: 54px;
+}
+
+.modal textarea {
+    min-height: 126px;
+    resize: vertical;
+}
+
+.modal input:focus,
+.modal textarea:focus {
+    border-color: var(--aqua);
+}
+
+.modal input:hover,
+.modal textarea:hover {
+    border-color: var(--teal);
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+    margin-top: 18px;
+}
+
+.modal-buttons button {
+    border: none;
+    min-width: 86px;
+    min-height: 48px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 900;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.modal-buttons button:hover {
+    transform: translateY(-1px);
+}
+
+.modal-buttons button:first-child {
+    background: #9ca3af;
+    color: var(--white);
+}
+
+.modal-buttons button:first-child:hover {
+    background: #6b7280;
+}
+
+.modal-buttons button:last-child {
+    background: #2563eb;
+    color: var(--white);
+}
+
+.modal-buttons button:last-child:hover {
+    background: #1d4ed8;
+}
+
+@media (max-width: 620px) {
+    .modal-overlay {
+        padding: 14px;
+        align-items: flex-start;
+    }
+
+    .modal {
+        padding: 28px 20px;
+        margin-top: 24px;
+    }
+
+    .modal-buttons {
+        flex-direction: column-reverse;
+    }
+
+    .modal-buttons button {
+        width: 100%;
+    }
+}

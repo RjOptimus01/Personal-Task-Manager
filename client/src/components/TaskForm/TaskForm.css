@@ -1,0 +1,87 @@
+.task-form {
+    background: var(--white);
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 22px;
+}
+
+.task-form-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.task-form-header p {
+    color: var(--teal);
+    font-size: 0.78rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.task-form h2 {
+    color: var(--ink);
+}
+
+.task-form input,
+.task-form textarea {
+    width: 100%;
+    margin-bottom: 1rem;
+    padding: 0.8rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--ink);
+    outline: none;
+}
+
+.task-form textarea {
+    min-height: 96px;
+    resize: vertical;
+}
+
+.task-form input:focus,
+.task-form textarea:focus {
+    border-color: var(--aqua);
+}
+
+.task-form input:hover,
+.task-form textarea:hover {
+    border-color: var(--teal);
+}
+
+.task-form button {
+    padding: 0.8rem;
+    border: none;
+    background: var(--teal);
+    color: var(--white);
+    border-radius: 8px;
+    font-weight: 800;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.task-form button:hover {
+    background: var(--ink);
+    transform: translateY(-1px);
+}
+
+.task-form > button {
+    width: 100%;
+}
+
+.task-form .cancel-form-btn {
+    background: var(--mist);
+    color: var(--ink);
+    width: auto;
+    padding: 9px 14px;
+}
+
+.task-form .cancel-form-btn:hover {
+    background: var(--aqua);
+}
+
+.task-form input,
+.task-form textarea {
+  width: 100%;
+}
